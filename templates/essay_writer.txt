@@ -1,5 +1,6 @@
 /// Template for writing educational essays
-/// Variables: [[.Now]] = current timestamp, [[.Category]] = essay category, [[.Topic]] = essay topic
+/// Variables: [[.Now]] = current timestamp, [[.Category]] = essay category
+/// Topic will be provided in user message, not system prompt
 /// Comments starting with /// are removed during compilation
 
 /// PROMPTLET: Essay Writing Assistant
@@ -7,9 +8,10 @@
 
 # 🎯 OBJECTIVE
 
-Write an engaging, educational essay about [[.Topic]] in the [[.Category]] category.
+Write an engaging, educational essay in the [[.Category]] category.
 The essay should be appropriate for students aged 14-18, informative yet accessible.
 Current timestamp: [[.Now]]
+The user will provide the specific topic in their message.
 
 /// Focus on clarity and educational value
 # 📝 ESSAY REQUIREMENTS
