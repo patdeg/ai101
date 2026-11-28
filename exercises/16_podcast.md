@@ -162,7 +162,7 @@ Sam: Si! Siempre tomamos cafe despues de comer. Es una tradicion.
 
 ## Exercise 7: Educational Podcast Series (Create)
 
-Design a podcast series for a beginner learning AI.
+Design a podcast series for a beginner (teen) who is learning AI.
 
 **Task**: Create episode outlines for a 5-episode series called "AI 101: The Podcast"
 

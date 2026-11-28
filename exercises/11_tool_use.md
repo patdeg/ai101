@@ -1,6 +1,6 @@
-# Exercise 10: Tool Use - Building AI Agents with Function Calling
+# Exercise 11: Tool Use - Building AI Agents with Function Calling
 
-[← Previous: Tavily Extract](09_tavily_extract.md) | [Back to Exercises](README.md) | [Next: Web Search (Groq) →](11_web_search.md)
+[← Previous: Tavily Extract](10_tavily_extract.md) | [Back to Exercises](README.md) | [Next: Web Search (Groq) →](12_web_search.md)
 
 ## What You Learned
 
@@ -27,7 +27,7 @@ export OPENROUTER_API_KEY='sk-or-v1-your-key'
 export TAVILY_API_KEY='tvly-your-key'
 ```
 
-## Exercise 10.1: Single Tool Agent
+## Exercise 11.1: Single Tool Agent
 
 Build an agent that uses one tool at a time:
 
@@ -78,7 +78,7 @@ queries = [
 - Importance of clear tool descriptions
 - Parameter validation
 
-## Exercise 10.2: Multi-Tool Agent
+## Exercise 11.2: Multi-Tool Agent
 
 Build an agent with multiple tools and let it choose:
 
@@ -127,7 +127,7 @@ const tools = [
 - Ability to chain multiple tools
 - Parallel vs. sequential execution
 
-## Exercise 10.3: Custom Tools - Calculator
+## Exercise 11.3: Custom Tools - Calculator
 
 Add a custom calculation tool:
 
@@ -188,7 +188,7 @@ tools = [
 - Multi-step reasoning with tools
 - Error handling in agents
 
-## Exercise 10.4: Research Agent
+## Exercise 11.4: Research Agent
 
 **Real-world application:** Build an autonomous research agent.
 
@@ -279,7 +279,7 @@ QUERY="Research the topic '$TOPIC' by:
    - Cross-reference multiple sources
    - Flag conflicting information
 
-## Exercise 10.5: Interactive Agent Loop
+## Exercise 11.5: Interactive Agent Loop
 
 **Goal:** Build a chat agent that can use tools during conversation.
 
@@ -344,7 +344,7 @@ while True:
    - `/extract <url>` - force extraction
    - `/summarize` - summarize conversation
 
-## Exercise 10.6: Agent Cost Optimization
+## Exercise 11.6: Agent Cost Optimization
 
 **Goal:** Minimize API costs while maximizing usefulness.
 
@@ -395,7 +395,7 @@ tavily_cost = 0  # free tier
 print(f"Session cost: ${groq_cost:.4f}")
 ```
 
-## Exercise 10.7: Multi-Agent System
+## Exercise 11.7: Multi-Agent System
 
 **Advanced:** Build multiple specialized agents that work together.
 
@@ -488,15 +488,15 @@ Congratulations! You've completed all 10 core exercises. You now know how to:
 ---
 
 **Related Examples:**
-- [bash/10_tool_use_minimal.sh](../bash/10_tool_use_minimal.sh)
-- [bash/10_tool_use_full.sh](../bash/10_tool_use_full.sh)
-- [nodejs/10_tool_use.js](../nodejs/10_tool_use.js)
-- [python/10_tool_use.py](../python/10_tool_use.py)
-- [go/10_tool_use.go](../go/10_tool_use.go)
+- [bash/11_tool_use_minimal.sh](../bash/11_tool_use_minimal.sh)
+- [bash/11_tool_use_full.sh](../bash/11_tool_use_full.sh)
+- [nodejs/11_tool_use.js](../nodejs/11_tool_use.js)
+- [python/11_tool_use.py](../python/11_tool_use.py)
+- [go/11_tool_use.go](../go/11_tool_use.go)
 
 **See also:**
-- [Exercise 8: Tavily Search](08_tavily_search.md) - Web search tool
-- [Exercise 9: Tavily Extract](09_tavily_extract.md) - Content extraction tool
+- [Exercise 9: Tavily Search](09_tavily_search.md) - Web search tool
+- [Exercise 10: Tavily Extract](10_tavily_extract.md) - Content extraction tool
 - [Exercise 1: Basic Chat](01_basic_chat.md) - OpenRouter fundamentals
 
-[← Previous: Tavily Extract](09_tavily_extract.md) | [Back to Exercises](README.md) | [Next: Web Search (Groq) →](11_web_search.md)
+[← Previous: Tavily Extract](10_tavily_extract.md) | [Back to Exercises](README.md) | [Next: Web Search (Groq) →](12_web_search.md)

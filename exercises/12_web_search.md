@@ -1,6 +1,6 @@
-# Exercise 11: Web Search (OpenRouter `:online`)
+# Exercise 12: Web Search (OpenRouter `:online`)
 
-[← Previous: Tool Use](10_tool_use.md) | [Back to Exercises](README.md) | [Next: Code Execution →](12_code_execution.md)
+[← Previous: Tool Use](11_tool_use.md) | [Back to Exercises](README.md) | [Next: Code Execution →](13_code_execution.md)
 
 ## What You’ll Learn
 - Using OpenRouter's built-in web-search plugin (append `:online` to any model slug)
@@ -19,7 +19,7 @@ Run a baseline example in your preferred language:
 
 Tip: Keep the terminal open so you can quickly rerun with small edits.
 
-## Exercise 11.1: Fresh Events vs. Timeless Facts
+## Exercise 12.1: Fresh Events vs. Timeless Facts
 
 Goal: Learn when the model chooses to search.
 
@@ -36,7 +36,7 @@ Success criteria:
 Reflect:
 - How do you detect that a search happened? (Look for citations, reasoning, or executed tools.)
 
-## Exercise 11.2: Boolean Logic Queries (AND/OR)
+## Exercise 12.2: Boolean Logic Queries (AND/OR)
 
 Goal: Practice precise information needs.
 
@@ -53,7 +53,7 @@ Success criteria:
 Reflect:
 - Did the model respect your AND/OR intent? How did you verify correctness?
 
-## Exercise 11.3: Source Control (Include/Exclude Domains)
+## Exercise 12.3: Source Control (Include/Exclude Domains)
 
 Goal: Improve signal-to-noise by steering sources. Some deployments allow specifying domain hints; only add these if your docs/account confirm support.
 
@@ -71,7 +71,7 @@ Success criteria:
 Reflect:
 - Which produced higher-quality citations? Any trade-offs (fewer results, narrower scope)?
 
-## Exercise 11.4: Country Hint and Localization
+## Exercise 12.4: Country Hint and Localization
 
 Goal: Observe geographic bias in results.
 
@@ -84,7 +84,7 @@ Success criteria:
 Reflect:
 - When would localization matter in real products? How could you expose it as a user setting?
 
-## Exercise 11.5: Model Comparison (small vs. large `:online`)
+## Exercise 12.5: Model Comparison (small vs. large `:online`)
 
 Goal: Evaluate trade-offs between model sizes when web search is layered on top.
 
@@ -116,10 +116,10 @@ Ship it as a script in your language of choice. Share a screenshot of the output
 - How would you handle conflicting sources?
 
 ## Related Examples
-- [bash/11_web_search_full.sh](../bash/11_web_search_full.sh)
-- [nodejs/11_web_search.js](../nodejs/11_web_search.js)
-- [python/11_web_search.py](../python/11_web_search.py)
-- [go/11_web_search.go](../go/11_web_search.go)
+- [bash/12_web_search_full.sh](../bash/12_web_search_full.sh)
+- [nodejs/12_web_search.js](../nodejs/12_web_search.js)
+- [python/12_web_search.py](../python/12_web_search.py)
+- [go/12_web_search.go](../go/12_web_search.go)
 
-[← Previous: Tool Use](10_tool_use.md) | [Back to Exercises](README.md) | [Next: Code Execution →](12_code_execution.md)
+[← Previous: Tool Use](11_tool_use.md) | [Back to Exercises](README.md) | [Next: Code Execution →](13_code_execution.md)
 

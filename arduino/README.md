@@ -1487,11 +1487,11 @@ Ready to deepen your understanding? Check out the **[exercises/](../exercises/)*
 
 - **[Exercise 1: Basic Chat](../exercises/01_basic_chat.md)** - Temperature, tokens, cost tracking
 - **[Exercise 2: System Prompt](../exercises/02_system_prompt.md)** - Personas, JSON mode, constraints
-- **[Exercise 3: Vision](../exercises/03_vision.md)** - Resolution, OCR, multi-image analysis
-- **[Exercise 4: Safety Text](../exercises/04_safety_text.md)** - Content moderation, validators
-- **[Exercise 5: Safety Image](../exercises/05_safety_image.md)** - Vision moderation, context
-- **[Exercise 6: Prompt Guard](../exercises/06_prompt_guard.md)** - Jailbreak detection, security
-- **[Exercise 7: Whisper](../exercises/07_whisper.md)** - Quality tests, languages, noise
+- **[Exercise 4: Vision](../exercises/04_vision.md)** - Resolution, OCR, multi-image analysis
+- **[Exercise 5: Safety Text](../exercises/05_safety_text.md)** - Content moderation, validators
+- **[Exercise 6: Safety Image](../exercises/06_safety_image.md)** - Vision moderation, context
+- **[Exercise 7: Prompt Guard](../exercises/07_prompt_guard.md)** - Jailbreak detection, security
+- **[Exercise 8: Whisper](../exercises/08_whisper.md)** - Quality tests, languages, noise
 
 While many exercises are focused on command-line tools, the concepts apply to embedded systems too!
 

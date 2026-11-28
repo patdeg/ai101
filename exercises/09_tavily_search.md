@@ -1,6 +1,6 @@
-# Exercise 8: Tavily Search - AI-Powered Web Search
+# Exercise 9: Tavily Search - AI-Powered Web Search
 
-[← Previous: Whisper](07_whisper.md) | [Back to Exercises](README.md) | [Next: Tavily Extract →](09_tavily_extract.md)
+[← Previous: Whisper](08_whisper.md) | [Back to Exercises](README.md) | [Next: Tavily Extract →](10_tavily_extract.md)
 
 ## What You Learned
 
@@ -21,7 +21,7 @@
    export TAVILY_API_KEY='tvly-your-key-here'
    ```
 
-## Exercise 8.1: News Search with Time Restrictions
+## Exercise 9.1: News Search with Time Restrictions
 
 Search for recent news with different time windows:
 
@@ -59,7 +59,7 @@ Search for recent news with different time windows:
 - Are recent results more relevant than older ones?
 - Does AI answer change significantly with time range?
 
-## Exercise 8.2: Finance Search with Domain Filtering
+## Exercise 9.2: Finance Search with Domain Filtering
 
 Search financial news while controlling sources:
 
@@ -116,7 +116,7 @@ Search financial news while controlling sources:
 - Trade-offs between breadth and reliability
 - Cost of domain filtering (does it reduce result count?)
 
-## Exercise 8.3: Image Search with Descriptions
+## Exercise 9.3: Image Search with Descriptions
 
 Enable image search and AI-generated descriptions:
 
@@ -155,7 +155,7 @@ Enable image search and AI-generated descriptions:
 - Relevance of images to the query
 - Use cases for image search (tutorials, visual refs, diagrams)
 
-## Exercise 8.4: Search Depth Comparison
+## Exercise 9.4: Search Depth Comparison
 
 Compare "basic" vs. "advanced" search depth:
 
@@ -202,7 +202,7 @@ Compare "basic" vs. "advanced" search depth:
 - Trade-offs between speed and comprehensiveness
 - Use cases for each depth level
 
-## Exercise 8.5: Build an AI News Digest with Groq + ntfy.sh
+## Exercise 9.5: Build an AI News Digest with Groq + ntfy.sh
 
 **Real-world application:** Create a personalized news digest that searches for topics you care about, summarizes them with AI, and sends you a notification.
 
@@ -412,19 +412,19 @@ After completing these exercises, consider:
 
 ## Next Steps
 
-Learn about content extraction with [Exercise 9: Tavily Extract](09_tavily_extract.md).
+Learn about content extraction with [Exercise 10: Tavily Extract](10_tavily_extract.md).
 
 ---
 
 **Related Examples:**
-- [bash/08_tavily_search_minimal.sh](../bash/08_tavily_search_minimal.sh)
-- [bash/08_tavily_search_full.sh](../bash/08_tavily_search_full.sh)
-- [nodejs/08_tavily_search.js](../nodejs/08_tavily_search.js)
-- [python/08_tavily_search.py](../python/08_tavily_search.py)
-- [go/08_tavily_search.go](../go/08_tavily_search.go)
+- [bash/09_tavily_search_minimal.sh](../bash/09_tavily_search_minimal.sh)
+- [bash/09_tavily_search_full.sh](../bash/09_tavily_search_full.sh)
+- [nodejs/09_tavily_search.js](../nodejs/09_tavily_search.js)
+- [python/09_tavily_search.py](../python/09_tavily_search.py)
+- [go/09_tavily_search.go](../go/09_tavily_search.go)
 
 **See also:**
 - [Exercise 1: Basic Chat](01_basic_chat.md) - Using Groq for AI completions
-- [Exercise 10: Tool Use](10_tool_use.md) - Combining Tavily with Groq tool calling
+- [Exercise 11: Tool Use](11_tool_use.md) - Combining Tavily with Groq tool calling
 
-[← Previous: Whisper](07_whisper.md) | [Back to Exercises](README.md) | [Next: Tavily Extract →](09_tavily_extract.md)
+[← Previous: Whisper](08_whisper.md) | [Back to Exercises](README.md) | [Next: Tavily Extract →](10_tavily_extract.md)

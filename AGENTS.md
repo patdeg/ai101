@@ -4,7 +4,7 @@ This file provides guidance to AI coding assistants (GitHub Copilot, Cursor, Ope
 
 ## Project Overview
 
-**ai101** is an educational repository teaching **responsible AI development** across 5 different languages/platforms. This is a **training project** designed for beginners (starting with a teen beginner), so **code clarity, educational value, and AI safety** are the top priorities.
+**ai101** is an educational repository teaching **responsible AI development** across 5 different languages/platforms. This is a **training project** designed for beginners (a teen is the first audience), so **code clarity, educational value, and AI safety** are the top priorities.
 
 ### Primary Goal
 Create a "Rosetta Stone" of AI API examples that teach programming fundamentals while demonstrating practical AI integration **with safety built in from day one**. Every learner should understand not just what they *can* build, but what they *should* build responsibly.
@@ -268,7 +268,7 @@ S14: Code Interpreter Abuse
 5. Test changes before committing
 
 ### Creating Documentation
-- Use clear, simple language (teen reading level)
+- Use clear, simple language (a beginner teen's reading level)
 - Include code examples for every concept
 - Show expected output
 - Provide troubleshooting tips
@@ -277,7 +277,7 @@ S14: Code Interpreter Abuse
 ## Educational Philosophy
 
 ### Target Audience
-- **Primary:** a beginner (teen) (first exposure to AI APIs)
+- **Primary:** a beginner teen, first exposure to AI APIs
 - **Secondary:** Anyone learning AI API integration
 - **Assumption:** Basic familiarity with one programming language
 
@@ -470,4 +470,4 @@ When working on this repository:
 8. Dual versions for bash (minimal + full)
 9. 14 examples + 14 exercises for complete learning path
 
-**Remember:** The reader is learning AI for the first time. Make every line count as a teaching opportunity. Teach not just what AI *can* do, but what it *should* do responsibly.
+**Remember:** the reader may be a teen learning AI for the first time. Make every line count as a teaching opportunity. Teach not just what AI *can* do, but what it *should* do responsibly.

@@ -1,6 +1,6 @@
 # Exercise 22: Audiobook Mix
 
-[Previous: Music](21_audiobook_music.md) | [Index](README.md)
+[Previous: Music](21_audiobook_music.md) | [Index](README.md) | [Next: Creator Safety](23_creator_safety.md)
 
 ---
 

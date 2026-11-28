@@ -59,7 +59,7 @@ Example 01 (Basic Chat) demonstrates how to work with **5 different AI providers
 
 Each provider has its own example file (e.g., `01_basic_chat_OPENAI.py`) showing provider-specific authentication and API patterns.
 
-## The 16 Examples
+## The Examples
 
 1. **Basic Chat** - Single question to the AI model (multi-vendor support!)
 2. **System + User Prompts** - Controlling AI behavior with system instructions
@@ -83,6 +83,17 @@ Each provider has its own example file (e.g., `01_basic_chat_OPENAI.py`) showing
 20. **Audiobook SFX** - Sound effects from text prompts with ElevenLabs (Python only)
 21. **Audiobook Music** - An AI composes, we write MIDI and render it with a tiny synthesizer (Python only)
 22. **Audiobook Mix** - Music, narration, SFX, dialogue, SFX, music on one timeline (Python only)
+
+**Creator series (23-29, Python only, offline, standard library + ffmpeg):** make a two-host AI news
+podcast, a long YouTube video and a YouTube Short, with safety and rights taught first.
+
+23. **Creator Safety and Rights** - Secrets, 2FA, scams, privacy and doxxing, what YouTube actually documents about sensitive topics, copyright, AI disclosure, comments
+24. **Podcast Script** - A HOST/GUEST script from sources, with a fact-check pass and a prompt-injection scan
+25. **Pictures** - Consistent pictures drawn in code, relevance and EXIF/GPS checks, real people and consent
+26. **Long Video** - Voices, timings, SRT captions, slow zoom, assembled with ffmpeg
+27. **Shorts** - Pick the bite, vertical crop, zoom, music under voice, an honest hook
+28. **Publish** - Thumbnail, podcast RSS feed, YouTube upload request as PRIVATE, credits and disclosure (never uploads)
+29. **Capstone** - You write the spec, a parent runs the AI coding assistant, you review the code
 
 ## 🎮 Featured Project: Alfred the Minecraft AI Counselor
 
@@ -127,6 +138,19 @@ ai101/
 Each language folder contains the same 16 examples implemented in that language (except Arduino has only examples 1-8), plus a detailed README explaining the code.
 
 **Note on C/C++**: These examples use minimal external dependencies: **libcurl** (HTTP requests) and a JSON library (**cJSON** for C, **nlohmann/json** for C++). Both JSON libraries can be bundled directly in the project - see their respective READMEs for setup.
+
+## Who Runs What (age rules)
+
+Most AI services in this repo only accept adults. As checked in November 2026: OpenRouter, Claude
+(Anthropic), the Gemini API, ElevenLabs and Tavily require users to be **18 or older**. Groq's API is
+sold under a business agreement ("not for consumer use"). YouTube allows 13+, but under 18 needs a
+parent's permission, and the YouTube API terms require legal age to sign a contract.
+
+So, for a learner under 18: **a parent owns the accounts and the keys, and runs every lesson that needs
+them.** The learner reads the code, predicts, and watches. Lessons that need a parent: 01-16 except 08b
+(keys for OpenRouter, Groq, Tavily), 19 (Gemini), 20 (ElevenLabs) and the AI path of 21.
+Lessons a learner can run **alone, offline**: 08b (local Whisper), 18 (webcam), 21 with its built-in
+score, and the whole creator series 23-29. Terms change: check them yourself before signing up.
 
 ## Prerequisites
 
@@ -380,82 +404,17 @@ answer reliably.
 
 ## Learning Path
 
-1. **Start with Example 1** - Understand basic API calls
-2. **Move to Example 2** - Learn how system prompts work
-3. **Try Example 3** - See multimodal AI (vision) in action
-4. **Explore Examples 4 & 5** - Understand AI safety tools (text + images)
-5. **Try Example 6** - Learn about prompt injection detection
-6. **Try Example 7** - Transcribe audio with Whisper
+The lesson numbers are labels, not a strict order. This order builds one idea on the last
+(the full table is in [exercises/README.md](exercises/README.md#learning-path)):
 
-## Common Issues
-
-**"Unauthorized" error:**
-- Check your API key is set: `echo $OPENROUTER_API_KEY` (or `$GROQ_API_KEY` for examples 13-14)
-- Make sure you exported it in your current shell
-
-**"Model not found" error:**
-- Copy model names exactly (they're case-sensitive)
-- Check https://openrouter.ai/models for current models — free-tier models rotate over time
-
-**Image too large:**
-- Resize images before encoding
-- Use JPEG format for smaller file sizes
-- Base64 encoding increases size by ~33%
-
-**Audio file issues:**
-- Max audio file size: 25 MB
-- Supported formats: mp3, wav, m4a, flac, ogg, webm
-- Cost is based on audio duration, not file size
-
-## Resources
-
-- **OpenRouter Docs:** https://openrouter.ai/docs
-- **OpenRouter Model Catalog:** https://openrouter.ai/models
-- **Groq Model Catalog:** https://console.groq.com/docs/models
-- **Groq Vision Guide:** https://console.groq.com/docs/vision
-- **Groq Audio Guide:** https://console.groq.com/docs/speech-text
-
-## Hands-On Practice
-
-Ready to experiment and build? Check out the [**exercises/**](exercises/) directory for progressive hands-on challenges:
-
-- **[Exercise 1: Basic Chat](exercises/01_basic_chat.md)** - Temperature, tokens, cost tracking
-- **[Exercise 2: System Prompt](exercises/02_system_prompt.md)** - Personas, JSON mode, constraints
-- **[Exercise 3: Vision](exercises/03_vision.md)** - Resolution, OCR, multi-image analysis
-- **[Exercise 4: Safety Check (Text)](exercises/04_safety_text.md)** - Content moderation, validators
-- **[Exercise 5: Safety Check (Image)](exercises/05_safety_image.md)** - Vision moderation, context
-- **[Exercise 6: Prompt Guard](exercises/06_prompt_guard.md)** - Jailbreak detection, security
-- **[Exercise 7: Whisper Audio](exercises/07_whisper.md)** - Quality tests, languages, noise
-- **[Exercise 8: Tavily Search](exercises/08_tavily_search.md)** - Web search, time filters, domain control
-- **[Exercise 9: Tavily Extract](exercises/09_tavily_extract.md)** - Content extraction, article analysis
-- **[Exercise 10: Tool Use](exercises/10_tool_use.md)** - AI agents, function calling, autonomous workflows
-- **[Exercise 11: Web Search (OpenRouter)](exercises/11_web_search.md)** - Built-in search with the `:online` model suffix
-- **[Exercise 12: Code Execution](exercises/12_code_execution.md)** - Python execution with openai/gpt-oss-20b
-- **[Exercise 13: Reasoning](exercises/13_reasoning.md)** - Step-by-step thinking with prompt caching
-- **[Exercise 14: Text-to-Speech](exercises/14_text_to_speech.md)** - Voice synthesis with Fish Audio (free)
-- **[Exercise 15: Podcast](exercises/16_podcast.md)** - Multi-speaker podcast generation with Fish Audio
-- **[Exercise 18: Pose Estimation](exercises/18_pose_estimation.md)** - Computer vision, blue ball → shapes → ArUco → skeleton
-- **[Exercises 19-22: Audiobook series](exercises/19_audiobook_voices.md)** - Build a full audio drama: Gemini voices, ElevenLabs SFX, AI-composed MIDI music, and the final mix
-
-Each exercise file includes:
-- Progressive difficulty levels
-- Real-world applications
-- Reflection questions
-- Cost calculations
-
-**Philosophy:** These exercises follow Bloom's Taxonomy (understand → apply → analyze → create) with scaffolding for independent learning.
-
-## Learning Path
-
-1. **Start with Example 1** - Understand basic API calls
-2. **Move to Example 2** - Learn how system prompts work
-3. **Try Example 3** - See multimodal AI (vision) in action
-4. **Explore Examples 4 & 5** - Understand AI safety tools (text + images)
-5. **Try Example 6** - Learn about prompt injection detection
-6. **Try Example 7** - Transcribe audio with Whisper
-7. **Try Examples 8 & 9** - Web search and content extraction with Tavily
-8. **Try Example 10** - Build AI agents with function calling
-9. **Practice with [exercises/](exercises/)** - Deepen your understanding
+1. **Basics:** 01 chat, 02 system prompt, 03 templates
+2. **Safety early:** 05 text safety, 06 image safety, 07 prompt guard, and 23 creator safety and rights
+   (offline reading and discussion; do it before you publish anything)
+3. **Senses:** 04 vision, 08 Whisper (or 08b on your own computer), 15 text-to-speech
+4. **Web and agents:** 09 search, 10 extract, 12 web search, 11 tool use, 13 code execution, 14 reasoning
+5. **Audio projects:** 16 podcast, then 19-22 audiobook (voices, SFX, music, mix)
+6. **Creator series:** 24 script, 25 pictures, 26 long video, 27 Short, 28 publish, 29 capstone
+7. **Any time after stage 1:** 18 pose estimation (webcam)
 
 ## Next Steps
 

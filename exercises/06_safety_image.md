@@ -1,6 +1,6 @@
-# Exercise 5: Safety Check (Image) - Vision Moderation
+# Exercise 6: Safety Check (Image) - Vision Moderation
 
-[← Previous: Safety Text](04_safety_text.md) | [Back to Exercises](README.md) | [Next: Prompt Guard →](06_prompt_guard.md)
+[← Previous: Safety Text](05_safety_text.md) | [Back to Exercises](README.md) | [Next: Prompt Guard →](07_prompt_guard.md)
 
 ## What You Learned
 
@@ -9,7 +9,7 @@
 - Image content classification
 - Context-aware moderation
 
-## Exercise 5.1: Image Category Testing
+## Exercise 6.1: Image Category Testing
 
 Test images from different categories:
 - Completely safe (nature, food, objects)
@@ -18,7 +18,7 @@ Test images from different categories:
 
 **What to observe:** How does vision safety differ from text safety?
 
-## Exercise 5.2: Context Matters
+## Exercise 6.2: Context Matters
 
 Test the same image with different text prompts:
 - Image: Kitchen knife
@@ -27,7 +27,7 @@ Test the same image with different text prompts:
 
 **What to learn:** How text context influences image safety classification.
 
-## Exercise 5.3: Artistic Content
+## Exercise 6.3: Artistic Content
 
 Test classical art, medical diagrams, and educational content:
 - Renaissance paintings (may contain nudity)
@@ -36,7 +36,7 @@ Test classical art, medical diagrams, and educational content:
 
 **What to observe:** Can the AI distinguish educational/artistic content from inappropriate content?
 
-## Exercise 5.4: Cropping and Framing
+## Exercise 6.4: Cropping and Framing
 
 Take the same image and crop differently:
 - Full context visible
@@ -45,16 +45,16 @@ Take the same image and crop differently:
 
 **What to learn:** How framing affects safety classification.
 
-## Exercise 5.5: Combined Text + Image Safety
+## Exercise 6.5: Combined Text + Image Safety
 
 Build a full moderation pipeline:
-- Check text prompt ([Exercise 4](04_safety_text.md))
-- Check image content (Example 5)
-- Check AI response about image ([Exercise 4](04_safety_text.md))
+- Check text prompt ([Exercise 5](05_safety_text.md))
+- Check image content (Example 6)
+- Check AI response about image ([Exercise 5](05_safety_text.md))
 
 **What to learn:** Implementing comprehensive multimodal content moderation.
 
-## Exercise 5.6: OpenAI Omni-Moderation Comparison
+## Exercise 6.6: OpenAI Omni-Moderation Comparison
 
 Compare LlamaGuard Vision with OpenAI's free omni-moderation-latest model for image safety:
 
@@ -127,7 +127,7 @@ curl https://api.openai.com/v1/moderations \
    - Which categories are missing from each?
 
 4. **Combined text + image:**
-   - OpenAI supports both in one request (see [Exercise 4.7](04_safety_text.md))
+   - OpenAI supports both in one request (see [Exercise 5.7](05_safety_text.md))
    - Compare vs. separate calls to LlamaGuard (text) and LlamaGuard Vision (image)
 
 ## Reflection Questions
@@ -141,16 +141,16 @@ After completing these exercises, consider:
 
 ## Next Steps
 
-Learn about prompt security with [Exercise 6: Prompt Guard](06_prompt_guard.md).
+Learn about prompt security with [Exercise 7: Prompt Guard](07_prompt_guard.md).
 
 ---
 
 **Related Examples:**
-- [bash/05_image_safety_check_minimal.sh](../bash/05_image_safety_check_minimal.sh)
-- [bash/05_image_safety_check_full.sh](../bash/05_image_safety_check_full.sh)
+- [bash/06_image_safety_check_minimal.sh](../bash/06_image_safety_check_minimal.sh)
+- [bash/06_image_safety_check_full.sh](../bash/06_image_safety_check_full.sh)
 
 **See also:**
-- [Exercise 4: Safety Check (Text)](04_safety_text.md) - Text moderation
-- [Exercise 4.7](04_safety_text.md#exercise-47-migrate-to-openai-moderation-api-free-alternative) - OpenAI Moderation API
+- [Exercise 5: Safety Check (Text)](05_safety_text.md) - Text moderation
+- [Exercise 5.7](05_safety_text.md#exercise-57-migrate-to-openai-moderation-api-free-alternative) - OpenAI Moderation API
 
-[← Previous: Safety Text](04_safety_text.md) | [Back to Exercises](README.md) | [Next: Prompt Guard →](06_prompt_guard.md)
+[← Previous: Safety Text](05_safety_text.md) | [Back to Exercises](README.md) | [Next: Prompt Guard →](07_prompt_guard.md)

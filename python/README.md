@@ -70,21 +70,22 @@ python3 01_basic_chat_SAMBA.py        # SambaNova
 
 # Other examples (currently Groq only)
 python3 02_system_prompt.py
-python3 03_vision.py
-python3 04_safety_check.py
-python3 05_prompt_guard.py
+python3 03_prompt_template.py
+python3 04_vision.py
+python3 05_safety_check.py
+python3 06_image_safety_check.py
 ```
 
 More examples:
 ```bash
-python3 06_prompt_guard.py
-python3 07_whisper.py
-python3 08_tavily_search.py    # Web search with AI-powered answers
-python3 09_tavily_extract.py   # Extract clean content from web pages
-python3 10_tool_use.py         # AI agents with function calling
-python3 11_web_search.py       # OpenRouter's :online suffix for built-in web search
-python3 12_code_execution.py   # openai/gpt-oss-20b Python execution (direct Groq)
-python3 13_reasoning.py        # Step-by-step thinking with prompt caching (direct Groq)
+python3 07_prompt_guard.py
+python3 08_whisper.py
+python3 09_tavily_search.py    # Web search with AI-powered answers
+python3 10_tavily_extract.py   # Extract clean content from web pages
+python3 11_tool_use.py         # AI agents with function calling
+python3 12_web_search.py       # OpenRouter's :online suffix for built-in web search
+python3 13_code_execution.py   # openai/gpt-oss-20b Python execution (direct Groq)
+python3 14_reasoning.py        # Step-by-step thinking with prompt caching (direct Groq)
 python3 08b_whisper_local.py     # Optional: Whisper on your own computer (pip install faster-whisper)
 python3 15_text_to_speech.py   # Fish Audio TTS via OpenRouter (free tier)
 
@@ -93,6 +94,16 @@ python3 19_audiobook_voices.py # Gemini TTS: narrator + two-person dialogue
 python3 20_audiobook_sfx.py    # ElevenLabs sound effects from text
 python3 21_audiobook_music.py  # AI writes the score; we render MIDI + WAV (--offline works without a key)
 python3 22_audiobook_mix.py    # Mix music, narration, SFX, dialogue, SFX, music (no API calls)
+
+# Creator series: podcast + long video + Short (NO key, offline; needs ffmpeg). Run in order.
+python3 23_creator_safety.py   # Preflight: secrets, personal info, sensitive topics
+python3 24_podcast_script.py   # Sample sources + two-host script + fact-check (fix the 4 mistakes!)
+python3 25_pictures.py         # Pictures drawn in code + relevance/EXIF/consent checks
+python3 26_long_video.py       # Voices, timings, captions.srt, long.mp4 (--burn, --espeak)
+python3 27_shorts.py           # Pick the bite, vertical 9:16 short.mp4 with music under voice
+python3 28_publish.py "Title"  # Thumbnail, RSS feed, YouTube request as PRIVATE (never uploads)
+python3 29_capstone_spec.py    # Write and check your own spec, then review AI-written code
+# Every script also has --check: an offline self-test.
 
 # Computer Vision (requires pip install ultralytics opencv-python numpy)
 python3 18_pose_estimation.py      # Real-time pose estimation with webcam
@@ -199,7 +210,7 @@ cp ~/Pictures/photo.jpg ./test_image.jpg
 
 **Run it:**
 ```bash
-python3 03_vision.py
+python3 04_vision.py
 ```
 
 **Understanding base64 in Python:**
@@ -263,7 +274,7 @@ print(f"{size / 1024:.2f} KB")
 
 **Run it:**
 ```bash
-python3 04_safety_check.py
+python3 05_safety_check.py
 ```
 
 **Safe message:**
@@ -343,7 +354,7 @@ S7:  Privacy Violations      S14: Code Interpreter Abuse
 
 **Run it:**
 ```bash
-python3 05_prompt_guard.py
+python3 07_prompt_guard.py
 ```
 
 **Jailbreak detected:**
@@ -775,18 +786,20 @@ Ready to deepen your understanding? Check out the **[exercises/](../exercises/)*
 
 - **[Exercise 1: Basic Chat](../exercises/01_basic_chat.md)** - Temperature, tokens, cost tracking
 - **[Exercise 2: System Prompt](../exercises/02_system_prompt.md)** - Personas, JSON mode, constraints
-- **[Exercise 3: Vision](../exercises/03_vision.md)** - Resolution, OCR, multi-image analysis
-- **[Exercise 4: Safety Text](../exercises/04_safety_text.md)** - Content moderation, validators
-- **[Exercise 5: Safety Image](../exercises/05_safety_image.md)** - Vision moderation, context
-- **[Exercise 6: Prompt Guard](../exercises/06_prompt_guard.md)** - Jailbreak detection, security
-- **[Exercise 7: Whisper](../exercises/07_whisper.md)** - Quality tests, languages, noise
-- **[Exercise 8: Tavily Search](../exercises/08_tavily_search.md)** - Web search, time filters, domain control
-- **[Exercise 9: Tavily Extract](../exercises/09_tavily_extract.md)** - Content extraction, article analysis
-- **[Exercise 10: Tool Use](../exercises/10_tool_use.md)** - AI agents, function calling, autonomous workflows
-- **[Exercise 11: Web Search (Groq)](../exercises/11_web_search.md)** - Built-in search with groq/compound-mini
-- **[Exercise 12: Code Execution](../exercises/12_code_execution.md)** - Python execution with openai/gpt-oss-20b
-- **[Exercise 13: Reasoning](../exercises/13_reasoning.md)** - Step-by-step thinking with prompt caching
-- **[Exercise 14: Text-to-Speech](../exercises/14_text_to_speech.md)** - Voice synthesis with 11 voices
+- **[Exercise 3: Prompt Templates](../exercises/03_prompt_template.md)** - Variables, conditionals
+- **[Exercise 4: Vision](../exercises/04_vision.md)** - Resolution, OCR, multi-image analysis
+- **[Exercise 5: Safety Text](../exercises/05_safety_text.md)** - Content moderation, validators
+- **[Exercise 6: Safety Image](../exercises/06_safety_image.md)** - Vision moderation, context
+- **[Exercise 7: Prompt Guard](../exercises/07_prompt_guard.md)** - Jailbreak detection, security
+- **[Exercise 8: Whisper](../exercises/08_whisper.md)** - Quality tests, languages, noise
+- **[Exercise 9: Tavily Search](../exercises/09_tavily_search.md)** - Web search, time filters, domain control
+- **[Exercise 10: Tavily Extract](../exercises/10_tavily_extract.md)** - Content extraction, article analysis
+- **[Exercise 11: Tool Use](../exercises/11_tool_use.md)** - AI agents, function calling, autonomous workflows
+- **[Exercise 12: Web Search (OpenRouter)](../exercises/12_web_search.md)** - Built-in search via the `:online` model suffix
+- **[Exercise 13: Code Execution](../exercises/13_code_execution.md)** - Python execution with openai/gpt-oss-20b
+- **[Exercise 14: Reasoning](../exercises/14_reasoning.md)** - Step-by-step thinking with prompt caching
+- **[Exercise 15: Text-to-Speech](../exercises/15_text_to_speech.md)** - Voice synthesis with Fish Audio
+- **[Exercise 16: Podcast](../exercises/16_podcast.md)** - Two-speaker podcast generation
 - **[Exercise 18: Pose Estimation](../exercises/18_pose_estimation.md)** - Computer vision, skeleton detection, webcam processing
 
 Each exercise includes progressive challenges, real-world applications, and reflection questions.

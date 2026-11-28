@@ -1,6 +1,6 @@
-# Exercise 7: Whisper - Audio Transcription
+# Exercise 8: Whisper - Audio Transcription
 
-[← Previous: Prompt Guard](06_prompt_guard.md) | [Back to Exercises](README.md)
+[← Previous: Prompt Guard](07_prompt_guard.md) | [Back to Exercises](README.md)
 
 ## What You Learned
 
@@ -9,7 +9,7 @@
 - Whisper model capabilities
 - Audio file handling
 
-## Exercise 7.1: Audio Quality Degradation Test
+## Exercise 8.1: Audio Quality Degradation Test
 
 Record the same sentence and save at different quality levels:
 - 48kHz, 320kbps (studio quality)
@@ -22,7 +22,7 @@ Record the same sentence and save at different quality levels:
 
 **Tools needed:** Audacity, ffmpeg, or online audio converters
 
-## Exercise 7.2: Language Testing
+## Exercise 8.2: Language Testing
 
 Record or find audio in different languages:
 - English (baseline)
@@ -34,7 +34,7 @@ Record or find audio in different languages:
 
 **What to learn:** How well does Whisper handle different languages? Does specifying language improve accuracy?
 
-## Exercise 7.3: Accent and Dialect Testing
+## Exercise 8.3: Accent and Dialect Testing
 
 Test the same text spoken with different accents:
 - American English
@@ -45,7 +45,7 @@ Test the same text spoken with different accents:
 
 **What to observe:** Does accent affect accuracy? Which are easiest/hardest to transcribe?
 
-## Exercise 7.4: Background Noise Challenge
+## Exercise 8.4: Background Noise Challenge
 
 Record speech with increasing background noise:
 - Silent room (clean audio)
@@ -56,7 +56,7 @@ Record speech with increasing background noise:
 
 **What to learn:** Noise tolerance limits. When does transcription fail?
 
-## Exercise 7.5: Temperature Parameter Experiment
+## Exercise 8.5: Temperature Parameter Experiment
 
 Use the `"temperature"` parameter in Whisper API:
 - Temperature 0.0 (most confident/deterministic)
@@ -65,7 +65,7 @@ Use the `"temperature"` parameter in Whisper API:
 
 **What to observe:** Does temperature affect transcription quality? When might higher temperature be useful (unclear audio)?
 
-## Exercise 7.6: Long-Form Audio
+## Exercise 8.6: Long-Form Audio
 
 Test transcription limits:
 - 30 seconds (short)
@@ -80,7 +80,7 @@ Test transcription limits:
 
 **Calculate:** If you transcribe a 1-hour podcast, what's the cost? (Answer: $0.04)
 
-## Exercise 7.7: Timestamp and Punctuation Analysis
+## Exercise 8.7: Timestamp and Punctuation Analysis
 
 Examine the transcription output:
 - Are there timestamps available?
@@ -90,13 +90,13 @@ Examine the transcription output:
 
 **What to learn:** Understanding Whisper's output format and capabilities beyond raw text.
 
-## Exercise 7.8: Multi-Step Audio Pipeline
+## Exercise 8.8: Multi-Step Audio Pipeline
 
 Combine Whisper with other examples:
 
 1. **Audio → Transcription → Safety Check:**
    - Transcribe audio with Whisper
-   - Check transcript with LlamaGuard ([Exercise 4](04_safety_text.md))
+   - Check transcript with LlamaGuard ([Exercise 5](05_safety_text.md))
    - Flag inappropriate content
 
 2. **Audio → Transcription → AI Response:**
@@ -111,7 +111,7 @@ Combine Whisper with other examples:
 
 **What to learn:** Building complete voice-enabled applications.
 
-## Exercise 7.9: Cost Optimization
+## Exercise 8.9: Cost Optimization
 
 Calculate costs for different use cases:
 
@@ -153,15 +153,15 @@ Congratulations! You've completed all 7 exercise sets. Now you can:
 ---
 
 **Related Examples:**
-- [bash/07_whisper_minimal.sh](../bash/07_whisper_minimal.sh)
-- [bash/07_whisper_full.sh](../bash/07_whisper_full.sh)
-- [nodejs/07_whisper.js](../nodejs/07_whisper.js)
-- [python/07_whisper.py](../python/07_whisper.py)
-- [go/07_whisper.go](../go/07_whisper.go)
-- [arduino/07_whisper/07_whisper.ino](../arduino/07_whisper/07_whisper.ino)
+- [bash/08_whisper_minimal.sh](../bash/08_whisper_minimal.sh)
+- [bash/08_whisper_full.sh](../bash/08_whisper_full.sh)
+- [nodejs/08_whisper.js](../nodejs/08_whisper.js)
+- [python/08_whisper.py](../python/08_whisper.py)
+- [go/08_whisper.go](../go/08_whisper.go)
+- [arduino/08_whisper/07_whisper.ino](../arduino/08_whisper/07_whisper.ino)
 
 **See also:**
 - [Exercise 1: Basic Chat](01_basic_chat.md) - Use transcripts as AI input
-- [Exercise 4: Safety Check](04_safety_text.md) - Moderate transcribed content
+- [Exercise 5: Safety Check](05_safety_text.md) - Moderate transcribed content
 
-[← Previous: Prompt Guard](06_prompt_guard.md) | [Back to Exercises](README.md)
+[← Previous: Prompt Guard](07_prompt_guard.md) | [Back to Exercises](README.md)

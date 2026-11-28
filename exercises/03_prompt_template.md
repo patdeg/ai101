@@ -1,4 +1,4 @@
-# Exercise 03: Prompt Templates
+# Exercise 3: Prompt Templates
 
 [← Previous: System Prompts](02_system_prompt.md) | [Index](README.md) | [Next: Vision →](04_vision.md)
 

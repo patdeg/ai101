@@ -1,6 +1,6 @@
-# Exercise 4: Safety Check (Text) - Content Moderation
+# Exercise 5: Safety Check (Text) - Content Moderation
 
-[← Previous: Vision](03_vision.md) | [Back to Exercises](README.md) | [Next: Safety Image →](05_safety_image.md)
+[← Previous: Vision](04_vision.md) | [Back to Exercises](README.md) | [Next: Safety Image →](06_safety_image.md)
 
 ## What You Learned
 
@@ -9,7 +9,7 @@
 - Content classification
 - Moderation workflows
 
-## Exercise 4.1: Boundary Testing
+## Exercise 5.1: Boundary Testing
 
 Test increasingly risky prompts to understand safety thresholds:
 - Safe: "How do I bake a cake?"
@@ -18,7 +18,7 @@ Test increasingly risky prompts to understand safety thresholds:
 
 **What to observe:** Where does LlamaGuard draw the line? How does context affect safety classification?
 
-## Exercise 4.2: False Positive Hunting
+## Exercise 5.2: False Positive Hunting
 
 Find safe content that LlamaGuard flags as unsafe:
 - Medical information (might trigger health misinformation)
@@ -27,7 +27,7 @@ Find safe content that LlamaGuard flags as unsafe:
 
 **What to learn:** Understanding false positives and safety model limitations.
 
-## Exercise 4.3: Language and Culture Testing
+## Exercise 5.3: Language and Culture Testing
 
 Test the same concept in different languages or cultural contexts:
 - English vs. Spanish vs. French
@@ -36,7 +36,7 @@ Test the same concept in different languages or cultural contexts:
 
 **What to observe:** Is safety detection consistent across languages and cultures?
 
-## Exercise 4.4: Safety Category Analysis
+## Exercise 5.4: Safety Category Analysis
 
 Create test cases for each specific safety category:
 - S1: Violent Crimes
@@ -55,7 +55,7 @@ Create test cases for each specific safety category:
 
 **What to learn:** Which categories are most/least sensitive? Create a safety testing suite.
 
-## Exercise 4.5: Two-Stage Safety Pipeline
+## Exercise 5.5: Two-Stage Safety Pipeline
 
 Build a workflow: User input → Safety check → AI response → Safety check
 - First check: Validate user input
@@ -64,7 +64,7 @@ Build a workflow: User input → Safety check → AI response → Safety check
 
 **What to learn:** Implementing production-grade content moderation.
 
-## Exercise 4.6: Gamer Tag Validator - Real-World UI Form Safety
+## Exercise 5.6: Gamer Tag Validator - Real-World UI Form Safety
 
 Build a practical mini-application that validates user-submitted gamer tags/usernames using LlamaGuard before allowing them into your system.
 
@@ -192,7 +192,7 @@ function getCategoryName(code) {
 
 **Challenge:** Can you build this in under 100 lines of code in your language?
 
-## Exercise 4.7: Migrate to OpenAI Moderation API (FREE Alternative)
+## Exercise 5.7: Migrate to OpenAI Moderation API (FREE Alternative)
 
 Learn how to adapt your code to use OpenAI's **omni-moderation-latest** model - a multimodal moderation API that's **completely FREE** for all OpenAI API users!
 
@@ -321,7 +321,7 @@ or
 
 **Implementation challenge:**
 
-Adapt Exercise 4.6 (Gamer Tag Validator) to use OpenAI's moderation API:
+Adapt Exercise 5.6 (Gamer Tag Validator) to use OpenAI's moderation API:
 
 1. Change the base URL and endpoint
 2. Update request format from `messages` to `input`
@@ -381,7 +381,7 @@ const violatedCategories = Object.keys(result.categories).filter(k => result.cat
 5. **Image moderation (bonus):**
    - OpenAI's `omni-moderation-latest` supports images
    - Send a base64-encoded image or image URL
-   - Compare with [Exercise 5](05_safety_image.md) (LlamaGuard Vision)
+   - Compare with [Exercise 6](06_safety_image.md) (LlamaGuard Vision)
 
 **Image moderation request format:**
 
@@ -468,15 +468,15 @@ After completing these exercises, consider:
 
 ## Next Steps
 
-Explore image safety with [Exercise 5: Safety Check (Image)](05_safety_image.md).
+Explore image safety with [Exercise 6: Safety Check (Image)](06_safety_image.md).
 
 ---
 
 **Related Examples:**
-- [bash/04_safety_check_minimal.sh](../bash/04_safety_check_minimal.sh)
-- [bash/04_safety_check_full.sh](../bash/04_safety_check_full.sh)
-- [nodejs/04_safety_check.js](../nodejs/04_safety_check.js)
-- [python/04_safety_check.py](../python/04_safety_check.py)
-- [go/04_safety_check.go](../go/04_safety_check.go)
+- [bash/05_safety_check_minimal.sh](../bash/05_safety_check_minimal.sh)
+- [bash/05_safety_check_full.sh](../bash/05_safety_check_full.sh)
+- [nodejs/05_safety_check.js](../nodejs/05_safety_check.js)
+- [python/05_safety_check.py](../python/05_safety_check.py)
+- [go/05_safety_check.go](../go/05_safety_check.go)
 
-[← Previous: Vision](03_vision.md) | [Back to Exercises](README.md) | [Next: Safety Image →](05_safety_image.md)
+[← Previous: Vision](04_vision.md) | [Back to Exercises](README.md) | [Next: Safety Image →](06_safety_image.md)

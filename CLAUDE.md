@@ -40,7 +40,7 @@ This project is part of the **Blue Fermion Labs** portfolio. As such, it follows
 
 ## Repository Overview
 
-This is `ai101` - an educational repository teaching **responsible AI development** across 7 languages/platforms. This is a **training project** for beginners (starting with a teen beginner), where **code clarity, educational value, and AI safety are the top priorities**.
+This is `ai101` - an educational repository teaching **responsible AI development** across 7 languages/platforms. This is a **training project** for beginners (a teen is the first audience), where **code clarity, educational value, and AI safety are the top priorities**.
 
 ### Primary Goal
 Create a "Rosetta Stone" of AI API examples that teach programming fundamentals while demonstrating practical AI integration **with safety built in from day one**. Every learner should understand not just what they *can* build, but what they *should* build responsibly.
@@ -85,6 +85,27 @@ to `python/audiobook/out/` (gitignored). Direct APIs, no proxy: Gemini TTS (`GEM
 (`ELEVENLABS_API_KEY`), OpenRouter for the AI composer (optional, falls back to a built-in score).
 Lessons 19-20 cache by request hash and 20 has a hard `MAX_CALLS`. Lessons 21-22 were tested offline;
 19, 20 and the AI path of 21 had NOT been run against the live APIs when written.
+
+**Creator series (23-29), Python only, standard library + ffmpeg (with libfreetype, fontconfig, libass for on-screen text), 100% offline.** Teaches a beginner teen
+to make a two-host AI news podcast, a long YouTube video and a YouTube Short, with creator
+safety and rights FIRST (23: secrets, 2FA, scams, privacy/doxxing/EXIF, COPPA, a Socratic look at what
+YouTube documents about sensitive topics vs creator folklore, copyright, AI disclosure, comments).
+24 script + fact-check + prompt-injection scan, 25 pictures drawn in code (PPM, no Pillow) + EXIF/GPS +
+consent checks, 26 voices/timings/SRT/ffmpeg, 27 Short (bite, vertical crop, zoom, own music under
+voice), 28 publish package (thumbnail, RSS, YouTube `videos.insert` body with `privacyStatus: private`;
+it NEVER uploads), 29 capstone spec + review. Shared helpers in `python/creator/kit.py`; outputs in
+`python/creator/out/` (gitignored); sample sources are invented (fictional town) and generated in code.
+Every script has `--check` (offline self-test). No key, no network, no YouTube calls in any of them.
+Do not add live API calls or uploads to this series: its point is that a learner runs it alone.
+
+**Age rule (checked 2026-11-27).** OpenRouter, Claude, the Gemini API, ElevenLabs and Tavily require
+18+; Groq's API is a business agreement; YouTube is 13+ with a parent's permission under 18, and the
+YouTube API needs legal age to contract. A parent owns accounts and keys and runs lessons 01-16 (except
+08b), 19, 20 and the AI path of 21. Every new lesson must keep an offline path a teen can run alone.
+
+**Learning order is documented, not encoded in file numbers.** Lesson numbers are labels; the staged
+order lives in `README.md` and `exercises/README.md` ("Learning Path"). Do not renumber existing files
+(they exist in 7 languages and are linked from outside the repo).
 
 ## Bash Directory: Dual Version Strategy
 
@@ -305,7 +326,7 @@ EOF
 
 ## Educational Philosophy
 
-**Target Audience**: a beginner (teen) (first exposure to AI APIs) and anyone learning AI API integration.
+**Target Audience**: a beginner teen with a first exposure to AI APIs, and anyone learning AI API integration.
 
 **Learning Progression**:
 1. HTTP requests, JSON, API basics
@@ -347,7 +368,7 @@ EOF
 The `exercises/` directory contains hands-on practice challenges designed using modern educational principles:
 
 - **Progressive difficulty**: Understand → Apply → Analyze → Create
-- **16 exercise files**: One per example (01-16)
+- **Exercise files**: one per example (01-16, 08b, 18-29)
 - **Safety integration**: Exercises 5-7 focus on content moderation and security
 - **Navigation**: Each file links to previous/next exercise and back to main index
 - **Cross-references**: Exercise files reference related code examples in language directories
@@ -365,6 +386,8 @@ The `exercises/` directory contains hands-on practice challenges designed using 
 - `exercises/14_reasoning.md` - Step-by-step thinking with caching
 - `exercises/15_text_to_speech.md` - Voice synthesis with Fish Audio (free)
 - `exercises/16_podcast.md` - Multi-speaker podcast generation
+- `exercises/18_pose_estimation.md`, `19-22_audiobook_*.md` - Webcam vision; audiobook series
+- `exercises/23_creator_safety.md` ... `29_capstone_spec.md` - Creator series (safety first)
 
 Each exercise file includes:
 - What the user learned from the basic example
@@ -387,4 +410,4 @@ When working on this repository:
 9. 16 examples + 16 exercises for complete learning path
 10. 7 languages: bash, nodejs, python, go, c, cpp, arduino
 
-**Remember**: The reader is learning AI for the first time. Make every line count as a teaching opportunity. Teach not just what AI *can* do, but what it *should* do responsibly.
+**Remember**: the reader may be a teen learning AI for the first time. Make every line count as a teaching opportunity. Teach not just what AI *can* do, but what it *should* do responsibly.

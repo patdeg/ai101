@@ -1,6 +1,6 @@
-# Exercise 12: Code Execution (openai/gpt-oss-20b)
+# Exercise 13: Code Execution (openai/gpt-oss-20b)
 
-[← Previous: Web Search](11_web_search.md) | [Back to Exercises](README.md) | [Next: Reasoning →](13_reasoning.md)
+[← Previous: Web Search](12_web_search.md) | [Back to Exercises](README.md) | [Next: Reasoning →](14_reasoning.md)
 
 ## What You’ll Learn
 - Using a Python-execution-capable model (`openai/gpt-oss-20b`)
@@ -19,7 +19,7 @@ Run a baseline example in your preferred language:
 
 Tip: Keep prompts short and specific. Ask for the exact code and output.
 
-## Exercise 12.1: Verify by Execution (Math Challenge)
+## Exercise 13.1: Verify by Execution (Math Challenge)
 
 Goal: Use code execution to guarantee correctness.
 
@@ -33,7 +33,7 @@ Success criteria:
 Reflect:
 - Why is executing code more reliable than mental math for large values?
 
-## Exercise 12.2: Trigger and Fix an Exception
+## Exercise 13.2: Trigger and Fix an Exception
 
 Goal: Practice exception handling.
 
@@ -47,7 +47,7 @@ Success criteria:
 Reflect:
 - How would you teach a beginner to read Python tracebacks?
 
-## Exercise 12.3: Robust Parsing (Invalid JSON)
+## Exercise 13.3: Robust Parsing (Invalid JSON)
 
 Goal: Build resilient code for real input messiness.
 
@@ -61,7 +61,7 @@ Success criteria:
 Reflect:
 - Why is defensive programming important when handling user input?
 
-## Exercise 12.4: Performance Contrast (Naive vs. Optimized)
+## Exercise 13.4: Performance Contrast (Naive vs. Optimized)
 
 Goal: Compare algorithm strategies using execution.
 
@@ -75,7 +75,7 @@ Success criteria:
 Reflect:
 - How do you decide when an optimization is worth the complexity?
 
-## Exercise 12.5: Upgrade the Model
+## Exercise 13.5: Upgrade the Model
 
 Goal: Explore model scaling effects (if available to your account).
 
@@ -100,9 +100,9 @@ Build a helper that accepts a student’s short Python snippet, executes it, and
 Safety tip: Scope to simple snippets and never run untrusted code in production without sandboxing.
 
 ## Related Examples
-- [bash/12_code_execution_full.sh](../bash/12_code_execution_full.sh)
-- [nodejs/12_code_execution.js](../nodejs/12_code_execution.js)
-- [python/12_code_execution.py](../python/12_code_execution.py)
-- [go/12_code_execution.go](../go/12_code_execution.go)
+- [bash/13_code_execution_full.sh](../bash/13_code_execution_full.sh)
+- [nodejs/13_code_execution.js](../nodejs/13_code_execution.js)
+- [python/13_code_execution.py](../python/13_code_execution.py)
+- [go/13_code_execution.go](../go/13_code_execution.go)
 
-[← Previous: Web Search](11_web_search.md) | [Back to Exercises](README.md) | [Next: Reasoning →](13_reasoning.md)
+[← Previous: Web Search](12_web_search.md) | [Back to Exercises](README.md) | [Next: Reasoning →](14_reasoning.md)

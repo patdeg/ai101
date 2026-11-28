@@ -1,6 +1,6 @@
-# Exercise 13: Reasoning with openai/gpt-oss-20b
+# Exercise 14: Reasoning with openai/gpt-oss-20b
 
-[← Previous: Code Execution](12_code_execution.md) | [Back to Exercises](README.md) | [Next: Text-to-Speech →](14_text_to_speech.md)
+[← Previous: Code Execution](13_code_execution.md) | [Back to Exercises](README.md) | [Next: Text-to-Speech →](15_text_to_speech.md)
 
 ## What You Learned
 
@@ -119,7 +119,7 @@ Experience:
 **With caching:** (600 × $0.05 + 20 × $0.10) / 1M = $0.000032 per request
 **Savings:** 48% cost reduction!
 
-## Exercise 13.1: Reasoning Format Comparison
+## Exercise 14.1: Reasoning Format Comparison
 
 **Goal:** Understand when to use each reasoning format.
 
@@ -159,7 +159,7 @@ curl ... -d '{
 
 **Hint:** Hidden format is useful when you want the benefit of reasoning (better accuracy) without showing the thinking process to end users.
 
-## Exercise 13.2: Reasoning Effort Levels
+## Exercise 14.2: Reasoning Effort Levels
 
 **Goal:** Understand the trade-off between reasoning depth and token cost.
 
@@ -187,7 +187,7 @@ for (const effort of efforts) {
 - Does higher effort produce better answers?
 - When would you use "low" effort? "high" effort?
 
-## Exercise 13.3: Cache Optimization Lab
+## Exercise 14.3: Cache Optimization Lab
 
 **Goal:** Build a multi-turn conversation optimized for caching.
 
@@ -237,7 +237,7 @@ for question in questions:
 
 **Expected result:** First ordering saves ~50% on input tokens!
 
-## Exercise 13.4: Multi-Step Reasoning Challenge
+## Exercise 14.4: Multi-Step Reasoning Challenge
 
 **Goal:** Use reasoning model for complex multi-step problems.
 
@@ -276,7 +276,7 @@ def factorial(n):
 - `reasoning_format: "parsed"` to see the thinking process
 - Track token usage for each problem
 
-## Exercise 13.5: Build a Cached Resume Analyzer
+## Exercise 14.5: Build a Cached Resume Analyzer
 
 **Real-world application:** Implement the agentresume.ai pattern.
 
@@ -355,7 +355,7 @@ done
 3. Add conversation history (questions + answers cached)
 4. Compare costs: cached vs non-cached ordering
 
-## Exercise 13.6: Cost Tracking Dashboard
+## Exercise 14.6: Cost Tracking Dashboard
 
 **Goal:** Build a token usage tracker that shows cache savings.
 
@@ -413,7 +413,7 @@ for i in range(10):
 tracker.print_report()
 ```
 
-## Exercise 13.7: Reasoning vs Chat Comparison
+## Exercise 14.7: Reasoning vs Chat Comparison
 
 **Goal:** Compare reasoning model with regular chat model.
 
@@ -475,14 +475,14 @@ console.log("Answer:", reasoningResponse.choices[0].message.content);
 ---
 
 **Related Examples:**
-- [bash/13_reasoning_minimal.sh](../bash/13_reasoning_minimal.sh)
-- [bash/13_reasoning_full.sh](../bash/13_reasoning_full.sh)
-- [nodejs/13_reasoning.js](../nodejs/13_reasoning.js)
-- [python/13_reasoning.py](../python/13_reasoning.py)
-- [go/13_reasoning.go](../go/13_reasoning.go)
+- [bash/14_reasoning_minimal.sh](../bash/14_reasoning_minimal.sh)
+- [bash/14_reasoning_full.sh](../bash/14_reasoning_full.sh)
+- [nodejs/14_reasoning.js](../nodejs/14_reasoning.js)
+- [python/14_reasoning.py](../python/14_reasoning.py)
+- [go/14_reasoning.go](../go/14_reasoning.go)
 
 **See also:**
 - [Exercise 1: Basic Chat](01_basic_chat.md) - Token usage fundamentals
-- [Exercise 12: Code Execution](12_code_execution.md) - Another openai model
+- [Exercise 13: Code Execution](13_code_execution.md) - Another openai model
 
-[← Previous: Code Execution](12_code_execution.md) | [Back to Exercises](README.md) | [Next: Text-to-Speech →](14_text_to_speech.md)
+[← Previous: Code Execution](13_code_execution.md) | [Back to Exercises](README.md) | [Next: Text-to-Speech →](15_text_to_speech.md)

@@ -309,19 +309,19 @@ Ready to deepen your understanding? Check out the **[exercises/](../exercises/)*
 
 - **[Exercise 1: Basic Chat](../exercises/01_basic_chat.md)** - Temperature, tokens, cost tracking
 - **[Exercise 2: System Prompt](../exercises/02_system_prompt.md)** - Personas, JSON mode, constraints
-- **[Exercise 3: Vision](../exercises/03_vision.md)** - Resolution, OCR, multi-image analysis
-- **[Exercise 4: Safety Text](../exercises/04_safety_text.md)** - Content moderation, validators
-- **[Exercise 5: Safety Image](../exercises/05_safety_image.md)** - Vision moderation, context
-- **[Exercise 6: Prompt Guard](../exercises/06_prompt_guard.md)** - Jailbreak detection, security
-- **[Exercise 7: Whisper](../exercises/07_whisper.md)** - Quality tests, languages, noise
-- **[Exercise 8: Tavily Search](../exercises/08_tavily_search.md)** - Web search, time filters, domain control
-- **[Exercise 9: Tavily Extract](../exercises/09_tavily_extract.md)** - Content extraction, article analysis
-- **[Exercise 10: Tool Use](../exercises/10_tool_use.md)** - AI agents, function calling, autonomous workflows
-- **[Exercise 11: Web Search](../exercises/11_web_search.md)** - Built-in search with google/gemini-3.8-flash:online
-- **[Exercise 12: Code Execution](../exercises/12_code_execution.md)** - Python execution with openai/gpt-oss-20b
-- **[Exercise 13: Reasoning](../exercises/13_reasoning.md)** - Step-by-step thinking with prompt caching
-- **[Exercise 14: Text-to-Speech](../exercises/14_text_to_speech.md)** - Voice synthesis with 11 voices
-- **[Exercise 15: Podcast](../exercises/16_podcast.md)** - Multi-speaker podcast generation with Gemini
+- **[Exercise 4: Vision](../exercises/04_vision.md)** - Resolution, OCR, multi-image analysis
+- **[Exercise 5: Safety Text](../exercises/05_safety_text.md)** - Content moderation, validators
+- **[Exercise 6: Safety Image](../exercises/06_safety_image.md)** - Vision moderation, context
+- **[Exercise 7: Prompt Guard](../exercises/07_prompt_guard.md)** - Jailbreak detection, security
+- **[Exercise 8: Whisper](../exercises/08_whisper.md)** - Quality tests, languages, noise
+- **[Exercise 9: Tavily Search](../exercises/09_tavily_search.md)** - Web search, time filters, domain control
+- **[Exercise 10: Tavily Extract](../exercises/10_tavily_extract.md)** - Content extraction, article analysis
+- **[Exercise 11: Tool Use](../exercises/11_tool_use.md)** - AI agents, function calling, autonomous workflows
+- **[Exercise 12: Web Search](../exercises/12_web_search.md)** - Built-in search with google/gemini-3.8-flash:online
+- **[Exercise 13: Code Execution](../exercises/13_code_execution.md)** - Python execution with openai/gpt-oss-20b
+- **[Exercise 14: Reasoning](../exercises/14_reasoning.md)** - Step-by-step thinking with prompt caching
+- **[Exercise 15: Text-to-Speech](../exercises/15_text_to_speech.md)** - Voice synthesis with 11 voices
+- **[Exercise 16: Podcast](../exercises/16_podcast.md)** - Multi-speaker podcast generation with Gemini
 
 Each exercise includes progressive challenges, real-world applications, and reflection questions.
 

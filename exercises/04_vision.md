@@ -1,6 +1,6 @@
-# Exercise 3: Vision - Image Analysis
+# Exercise 4: Vision - Image Analysis
 
-[← Previous: System Prompt](02_system_prompt.md) | [Back to Exercises](README.md) | [Next: Safety Text →](04_safety_text.md)
+[← Previous: System Prompt](02_system_prompt.md) | [Back to Exercises](README.md) | [Next: Safety Text →](05_safety_text.md)
 
 ## What You Learned
 
@@ -9,7 +9,7 @@
 - Vision capabilities
 - Image processing
 
-## Exercise 3.1: Image Resolution Testing
+## Exercise 4.1: Image Resolution Testing
 
 Take the same photo at different resolutions and test:
 - Original (e.g., 4000×3000 pixels)
@@ -21,7 +21,7 @@ Take the same photo at different resolutions and test:
 
 **What to observe:** At what resolution does the AI start missing details? Is there a quality/cost sweet spot?
 
-## Exercise 3.2: Image Compression Experiment
+## Exercise 4.2: Image Compression Experiment
 
 Save the same image with different JPEG quality levels:
 - Quality 100% (highest, largest file)
@@ -31,7 +31,7 @@ Save the same image with different JPEG quality levels:
 
 **What to learn:** How much can you compress images before vision accuracy degrades? Track file size vs. description quality.
 
-## Exercise 3.3: Multi-Image Comparison
+## Exercise 4.3: Multi-Image Comparison
 
 Send 2-5 images in one request (API supports up to 5):
 
@@ -52,7 +52,7 @@ Send 2-5 images in one request (API supports up to 5):
 
 **What to learn:** How well AI compares and contrasts multiple images.
 
-## Exercise 3.4: OCR and Text Detection
+## Exercise 4.4: OCR and Text Detection
 
 Test the AI's text recognition abilities:
 - Photo of a book page
@@ -65,7 +65,7 @@ Test the AI's text recognition abilities:
 
 **What to observe:** Accuracy with different fonts, handwriting, languages, and text sizes.
 
-## Exercise 3.5: Specific Question Types
+## Exercise 4.5: Specific Question Types
 
 Test different vision tasks:
 - **Counting:** "How many people are in this image?"
@@ -87,16 +87,16 @@ After completing these exercises, consider:
 
 ## Next Steps
 
-Learn about content safety with [Exercise 4: Safety Check (Text)](04_safety_text.md).
+Learn about content safety with [Exercise 5: Safety Check (Text)](05_safety_text.md).
 
 ---
 
 **Related Examples:**
-- [bash/03_vision_minimal.sh](../bash/03_vision_minimal.sh)
-- [bash/03_vision_full.sh](../bash/03_vision_full.sh)
-- [nodejs/03_vision.js](../nodejs/03_vision.js)
-- [python/03_vision.py](../python/03_vision.py)
-- [go/03_vision.go](../go/03_vision.go)
-- [arduino/03_vision/03_vision.ino](../arduino/03_vision/03_vision.ino)
+- [bash/04_vision_minimal.sh](../bash/04_vision_minimal.sh)
+- [bash/04_vision_full.sh](../bash/04_vision_full.sh)
+- [nodejs/04_vision.js](../nodejs/04_vision.js)
+- [python/04_vision.py](../python/04_vision.py)
+- [go/04_vision.go](../go/04_vision.go)
+- [arduino/04_vision/03_vision.ino](../arduino/04_vision/03_vision.ino)
 
-[← Previous: System Prompt](02_system_prompt.md) | [Back to Exercises](README.md) | [Next: Safety Text →](04_safety_text.md)
+[← Previous: System Prompt](02_system_prompt.md) | [Back to Exercises](README.md) | [Next: Safety Text →](05_safety_text.md)

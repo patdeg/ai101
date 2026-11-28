@@ -1,6 +1,6 @@
-# Exercise 9: Tavily Extract - Clean Content Extraction
+# Exercise 10: Tavily Extract - Clean Content Extraction
 
-[← Previous: Tavily Search](08_tavily_search.md) | [Back to Exercises](README.md) | [Next: Tool Use →](10_tool_use.md)
+[← Previous: Tavily Search](09_tavily_search.md) | [Back to Exercises](README.md) | [Next: Tool Use →](11_tool_use.md)
 
 ## What You Learned
 
@@ -12,12 +12,12 @@
 
 ## Getting Started
 
-Use the same Tavily API key from Exercise 8:
+Use the same Tavily API key from Exercise 9:
 ```bash
 export TAVILY_API_KEY='tvly-your-key-here'
 ```
 
-## Exercise 9.1: Basic vs. Advanced Extraction Depth
+## Exercise 10.1: Basic vs. Advanced Extraction Depth
 
 Compare extraction quality at different depths:
 
@@ -56,7 +56,7 @@ Compare extraction quality at different depths:
 - Content completeness (advanced may capture more)
 - When is basic "good enough"?
 
-## Exercise 9.2: Batch URL Extraction
+## Exercise 10.2: Batch URL Extraction
 
 Extract content from multiple URLs in one request:
 
@@ -94,7 +94,7 @@ Extract content from multiple URLs in one request:
 - Error handling (some URLs may fail)
 - Organizing extracted content
 
-## Exercise 9.3: Image Extraction and Analysis
+## Exercise 10.3: Image Extraction and Analysis
 
 Extract images from web content:
 
@@ -120,7 +120,7 @@ Extract images from web content:
    - Track image density
    - Compare tech blogs vs. news sites
 
-3. **Feed images to AI (combine with Exercise 3):**
+3. **Feed images to AI (combine with Exercise 4):**
    - Extract images from article
    - Analyze each with Groq vision model
    - Create image catalog with AI descriptions
@@ -130,7 +130,7 @@ Extract images from web content:
 - Image relevance (are they all article images?)
 - Use cases (archiving, analysis, training data)
 
-## Exercise 9.4: Build a Read-Later Service
+## Exercise 10.4: Build a Read-Later Service
 
 **Real-world application:** Create a personal read-later/web clipper service.
 
@@ -223,7 +223,7 @@ echo "✓ Saved: reading_list/$FILENAME"
    echo "$CONTENT" | mail -s "$TITLE" your@email.com
    ```
 
-## Exercise 9.5: AI-Powered Article Summarization Pipeline
+## Exercise 10.5: AI-Powered Article Summarization Pipeline
 
 **Real-world application:** Extract article, summarize with AI, send digest.
 
@@ -347,7 +347,7 @@ fi
 - Groq completion: ~500 tokens = $0.0002
 - **Total per summary: ~$0.0002**
 
-## Exercise 9.6: Build a Personal Knowledge Base
+## Exercise 10.6: Build a Personal Knowledge Base
 
 **Goal:** Extract and organize web content into a searchable knowledge base.
 
@@ -397,19 +397,19 @@ After completing these exercises, consider:
 
 ## Next Steps
 
-Learn about AI tool use with [Exercise 10: Tool Use](10_tool_use.md) - combining Tavily Search and Extract with Groq function calling.
+Learn about AI tool use with [Exercise 11: Tool Use](11_tool_use.md) - combining Tavily Search and Extract with Groq function calling.
 
 ---
 
 **Related Examples:**
-- [bash/09_tavily_extract_minimal.sh](../bash/09_tavily_extract_minimal.sh)
-- [bash/09_tavily_extract_full.sh](../bash/09_tavily_extract_full.sh)
-- [nodejs/09_tavily_extract.js](../nodejs/09_tavily_extract.js)
-- [python/09_tavily_extract.py](../python/09_tavily_extract.py)
-- [go/09_tavily_extract.go](../go/09_tavily_extract.go)
+- [bash/10_tavily_extract_minimal.sh](../bash/10_tavily_extract_minimal.sh)
+- [bash/10_tavily_extract_full.sh](../bash/10_tavily_extract_full.sh)
+- [nodejs/10_tavily_extract.js](../nodejs/10_tavily_extract.js)
+- [python/10_tavily_extract.py](../python/10_tavily_extract.py)
+- [go/10_tavily_extract.go](../go/10_tavily_extract.go)
 
 **See also:**
-- [Exercise 8: Tavily Search](08_tavily_search.md) - Web search with AI
-- [Exercise 3: Vision](03_vision.md) - Analyze extracted images
+- [Exercise 9: Tavily Search](09_tavily_search.md) - Web search with AI
+- [Exercise 4: Vision](04_vision.md) - Analyze extracted images
 
-[← Previous: Tavily Search](08_tavily_search.md) | [Back to Exercises](README.md) | [Next: Tool Use →](10_tool_use.md)
+[← Previous: Tavily Search](09_tavily_search.md) | [Back to Exercises](README.md) | [Next: Tool Use →](11_tool_use.md)

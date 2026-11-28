@@ -1,6 +1,6 @@
-# Exercise 14: Text-to-Speech Experiments
+# Exercise 15: Text-to-Speech Experiments
 
-[← Previous: Reasoning](13_reasoning.md) | [Back to Exercises](README.md)
+[← Previous: Reasoning](14_reasoning.md) | [Back to Exercises](README.md)
 
 ## Overview
 
@@ -22,7 +22,7 @@ availability, meant for learning and prototyping rather than production traffic.
 
 ---
 
-## Exercise 14.1: Build Your Own Voice Library
+## Exercise 15.1: Build Your Own Voice Library
 
 **Goal:** Since Fish Audio has no fixed named-voice list like `alloy` or `nova`, the
 first skill is building your own reference-ID library by browsing and auditioning
@@ -84,7 +84,7 @@ contexts = [
 
 ---
 
-## Exercise 14.2: Directing Delivery with Inline Style Tags
+## Exercise 15.2: Directing Delivery with Inline Style Tags
 
 **Goal:** Fish Audio has no separate `instructions` parameter - style direction lives
 **inside the text itself** as bracketed tags (e.g. `[excited]`, `[whispering]`,
@@ -172,7 +172,7 @@ characters = [
 
 ---
 
-## Exercise 14.3: Prosody and Format Applications
+## Exercise 15.3: Prosody and Format Applications
 
 **Goal:** Learn Fish Audio's `prosody` controls (speed) and output format options -
 check the exact parameter shape at https://openrouter.ai/fish-audio/s2.1-pro-free:free
@@ -249,7 +249,7 @@ for fmt in formats:
 
 ---
 
-## Exercise 14.4: Multilingual Voices
+## Exercise 15.4: Multilingual Voices
 
 **Goal:** Fish Audio S2.1 Pro is multilingual - check its current language coverage at
 https://fish.audio (or the model's OpenRouter page) rather than assuming a fixed list,
@@ -312,7 +312,7 @@ translations = {
 
 ---
 
-## Exercise 14.5: Free-Tier Tradeoffs and Scaling Beyond It
+## Exercise 15.5: Free-Tier Tradeoffs and Scaling Beyond It
 
 **Goal:** Understand what "free" actually costs you (rate limits, no SLA) and how
 you'd plan for scaling past the free tier.
@@ -370,7 +370,7 @@ def compare_backends(monthly_requests, avg_chars_per_request):
 
 ---
 
-## Exercise 14.6: Build a Real-World Application
+## Exercise 15.6: Build a Real-World Application
 
 **Goal:** Combine everything learned into a small end-to-end TTS application.
 
@@ -381,7 +381,7 @@ def compare_backends(monthly_requests, avg_chars_per_request):
 ```python
 class BlogAudioGenerator:
     def __init__(self, voice_id):
-        self.voice_id = voice_id  # from your library, Exercise 14.1
+        self.voice_id = voice_id  # from your library, Exercise 15.1
         self.format = "mp3"
 
     def generate_audio(self, blog_post):
@@ -437,7 +437,7 @@ class LanguageLearningAudio:
 class InteractiveStoryAudio:
     def __init__(self, character_voices):
         # character_voices: dict mapping character name -> reference ID,
-        # built from your library in Exercise 14.1
+        # built from your library in Exercise 15.1
         self.character_voices = character_voices
 
     def generate_story_segment(self, segment):
@@ -567,4 +567,4 @@ Try the example code files to see TTS in action:
 - [Exercise 1: Basic Chat](01_basic_chat.md) - API fundamentals and token usage
 - [Podcast](16_podcast.md) - the two-speaker version of this same model
 
-[← Previous: Reasoning](13_reasoning.md) | [Back to Exercises](README.md)
+[← Previous: Reasoning](14_reasoning.md) | [Back to Exercises](README.md)

@@ -1,6 +1,6 @@
 # Exercise 2: System Prompt - Controlling AI Behavior
 
-[← Previous: Basic Chat](01_basic_chat.md) | [Back to Exercises](README.md) | [Next: Vision →](03_vision.md)
+[← Previous: Basic Chat](01_basic_chat.md) | [Back to Exercises](README.md) | [Next: Vision →](04_vision.md)
 
 ## What You Learned
 
@@ -147,7 +147,7 @@ After completing these exercises, consider:
 
 ## Next Steps
 
-Ready to work with images? Move on to [Exercise 3: Vision](03_vision.md).
+Ready to work with images? Move on to [Exercise 4: Vision](04_vision.md).
 
 ---
 
@@ -158,4 +158,4 @@ Ready to work with images? Move on to [Exercise 3: Vision](03_vision.md).
 - [python/02_system_prompt.py](../python/02_system_prompt.py)
 - [go/02_system_prompt.go](../go/02_system_prompt.go)
 
-[← Previous: Basic Chat](01_basic_chat.md) | [Back to Exercises](README.md) | [Next: Vision →](03_vision.md)
+[← Previous: Basic Chat](01_basic_chat.md) | [Back to Exercises](README.md) | [Next: Vision →](04_vision.md)
